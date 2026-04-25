@@ -271,7 +271,7 @@ export default function Home() {
                 MOST POPULAR
               </div>
               <div className="text-sm font-medium text-indigo-600 mb-1">Pro Monthly</div>
-              <div className="text-4xl font-bold text-gray-900 mb-1">$9.99</div>
+              <div className="text-4xl font-bold text-gray-900 mb-1">$12.99</div>
               <div className="text-gray-400 text-sm mb-6">per month</div>
               <ul className="space-y-3 text-sm text-gray-600 mb-8">
                 {[
@@ -298,12 +298,12 @@ export default function Home() {
             {/* Pro Annual */}
             <div className="border border-gray-200 rounded-2xl p-6">
               <div className="text-sm font-medium text-gray-500 mb-1">Pro Annual</div>
-              <div className="text-4xl font-bold text-gray-900 mb-1">$59.99</div>
-              <div className="text-gray-400 text-sm mb-6">per year &middot; ~$5/mo</div>
+              <div className="text-4xl font-bold text-gray-900 mb-1">$95.88</div>
+              <div className="text-gray-400 text-sm mb-6">per year &middot; $7.99/mo</div>
               <ul className="space-y-3 text-sm text-gray-600 mb-8">
                 {[
                   "Everything in Pro Monthly",
-                  "40% savings vs monthly",
+                  "38% savings vs monthly",
                   "Early access to new features",
                 ].map((f) => (
                   <li key={f} className="flex items-center gap-2">
